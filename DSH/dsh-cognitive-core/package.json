@@ -1,0 +1,31 @@
+{
+  "name": "dsh-cognitive-core",
+  "version": "0.1.0",
+  "description": "数字中枢插件（dsh-cognitive-core）：CognitiveCore 总线与器官注册、五步运行闭环调度、快/慢/离线循环节奏、会话记忆链路调度、全器官联通适配（feiyu-mood/pet/speak-up/qq-bridge/fish-brain）",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dsh-fish-mind": "link:D:/LtFish/dsh-fish-mind"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ],
+      "external": [
+        "react"
+      ]
+    }
+  }
+}

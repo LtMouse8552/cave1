@@ -1,0 +1,16 @@
+{
+  "name": "dsh-fish-brain",
+  "version": "0.1.0",
+  "description": "大肥鱼大脑器官插件（dsh-fish-brain）：本地 glm4:9b（Ollama :11434）定向优化 —— 情绪标注器 + 记忆提炼器 + 提示词压缩器 + 记忆/情绪模型学习（训练数据导出与模型演进）",
+  "type": "module",
+  "main": "./lib/index.js",
+  "license": "MIT",
+  "dependencies": {
+    "dsh-fish-mind": "link:D:/LtFish/dsh-fish-mind"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

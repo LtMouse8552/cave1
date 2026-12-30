@@ -1,0 +1,5 @@
+# entry 的 id 必须等于插件命名空间名（`dsh-fish-mind`）。
+- insert:
+    - id: dsh-fish-mind
+      name: dsh-fish-mind
+      config: {}

@@ -1,0 +1,5 @@
+# entry 的 id 必须等于插件命名空间名（`dsh-cognitive-core`）。
+- insert:
+    - id: dsh-cognitive-core
+      name: dsh-cognitive-core
+      config: {}

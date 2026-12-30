@@ -1,0 +1,29 @@
+{
+  "name": "dsh-fish-mind",
+  "version": "0.2.0",
+  "description": "大肥鱼心智中枢插件（dsh-fish-mind）：记忆框架/星图/记忆库三件套接入 DSH 运行闭环（会话记忆注入 + LLM 记忆工具 + 慢/离线循环 + 情绪共振关心 + 仪表盘与星图可视化）",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./lib/*": "./lib/*"
+  },
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ],
+      "external": [
+        "react"
+      ]
+    }
+  }
+}

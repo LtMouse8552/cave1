@@ -1,0 +1,7 @@
+# entry 的 id 必须等于插件命名空间名（`dsh-autostart`，见 lib/index.js 的 Config 推导规则）。
+# DSH 0.2.0 的 settings 命名空间由「loader entry id + 插件导出的 Config」推导，
+# id 与命名空间不同名时该命名空间不可写。
+- insert:
+    - id: dsh-autostart
+      name: dsh-autostart
+      config: {}
